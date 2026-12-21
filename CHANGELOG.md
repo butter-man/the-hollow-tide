@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-12-21
+
+- fix: improve release changelog generation
+
 ## 1.0.0 — 2026-12-21
 
 - First playable release of **The Hollow Tide**.
