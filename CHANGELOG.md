@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.0.0 — 2026-12-21
+
+- First playable release of **The Hollow Tide**.
+- Added three procedural biome descents, six enemy behaviours and a multi-phase keeper encounter per depth.
+- Added 30 original relics with combat effects and item interactions.
+- Added custom canvas art, title and pause screens, map, combat HUD, run results and local run records.
+- Added static Pages build, semantic version metadata and automated publishing workflow.
