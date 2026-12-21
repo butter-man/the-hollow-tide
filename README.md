@@ -1,5 +1,7 @@
 # The Hollow Tide
 
+Отдельный прототип Drift Simulator находится в `drift/` и запускается по адресу `/drift/` при локальном запуске или после сборки Pages.
+
 An original top-down dark fantasy roguelike. Runs in a modern browser with no external game engine.
 
 ## Run

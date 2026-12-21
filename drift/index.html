@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101513">
+  <title>ГРАНЬ — симулятор дрифта</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="scene" width="1280" height="720" aria-label="Трасса дрифта"></canvas>
+    <section id="menu" class="menu"></section>
+    <header id="hud" class="hud" hidden>
+      <div class="hud-card brand"><small>DRIFT LAB · СЕССИЯ</small><strong id="hud-car"></strong><span id="hud-track"></span></div>
+      <div class="hud-card speed"><strong id="speed">000</strong><small>КМ/Ч</small></div>
+      <div class="hud-card gear"><strong id="gear">1</strong><small>ПЕРЕДАЧА</small></div>
+      <div class="hud-card rev"><div class="rev-label"><span>ОБОРОТЫ</span><strong id="rpm">900</strong></div><div class="rev-bar"><i id="rev-fill"></i></div></div>
+      <div class="hud-card score"><small>ОЧКИ ЗА ЗАНОС</small><strong id="score">0</strong><span id="combo">ГОТОВ К ЗАЕЗДУ</span></div>
+    </header>
+    <footer id="controls" hidden>WASD / ← → ПОВОРОТ <i>·</i> W / ↑ ГАЗ <i>·</i> S / ↓ ТОРМОЗ <i>·</i> SPACE РУЧНИК <i>·</i> SHIFT СЦЕПЛЕНИЕ <i>·</i> Q / E ПЕРЕДАЧА <i>·</i> ESC ПАУЗА</footer>
+    <nav id="touch" class="touch" hidden aria-label="Сенсорное управление"><div class="touch-steer"><button data-key="a">◀</button><button data-key="d">▶</button></div><div class="touch-pedals"><button data-key="s">ТОРМОЗ</button><button data-key=" ">РУЧНИК</button><button data-key="w">ГАЗ</button></div></nav>
+    <div id="notice" role="status"></div>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

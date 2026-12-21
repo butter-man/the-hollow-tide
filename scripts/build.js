@@ -13,4 +13,5 @@ html=html.replace('href="src/style.css"',`href="src/style.css?v=${version}"`)
 fs.writeFileSync(path.join(out,'index.html'),html);
 for(const name of ['version.json','.nojekyll'])fs.copyFileSync(path.join(root,name),path.join(out,name));
 fs.cpSync(path.join(root,'src'),path.join(out,'src'),{recursive:true});
+fs.cpSync(path.join(root,'drift'),path.join(out,'drift'),{recursive:true});
 console.log(`Built Pages site at ${out}`);
