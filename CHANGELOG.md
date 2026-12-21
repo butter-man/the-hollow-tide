@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12-21
+
+- fix: keep relic summary visible on small screens
+
 ## 1.1.0 — 2026-12-21
 
 - feat: Russian game UI, start fix, and dark fantasy visuals
