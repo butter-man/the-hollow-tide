@@ -47,10 +47,16 @@ jobs:
 
       - name: Select version increment
         id: bump
+        env:
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         shell: bash
         run: |
           if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
             echo "kind=${{ inputs.bump }}" >> "$GITHUB_OUTPUT"
+          elif [[ "$COMMIT_MESSAGE" == *"BREAKING CHANGE:"* ]]; then
+            echo "kind=major" >> "$GITHUB_OUTPUT"
+          elif [[ "$COMMIT_MESSAGE" == feat:* || "$COMMIT_MESSAGE" == feat\(* ]]; then
+            echo "kind=minor" >> "$GITHUB_OUTPUT"
           else
             echo "kind=patch" >> "$GITHUB_OUTPUT"
           fi

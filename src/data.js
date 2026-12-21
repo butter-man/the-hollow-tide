@@ -1,4 +1,38 @@
 export const RELICS=[
-['Saltglass Eye','A shard that remembers every wound.','common','+1 shot power'],['Widow’s Compass','It points toward what you have lost.','common','+12% movement'],['Cinder Rosary','Warm beads, cold prayer.','uncommon','Shots burn briefly'],['Moth Crown','A pale monarch with powder wings.','uncommon','Orbiting ward'],['Drowned Bell','Its note arrives before its sound.','rare','Shots pierce'],['Marrow Key','Cut from a door that had no house.','common','+1 armor'],['Velvet Lung','Breath borrowed from the deep.','uncommon','+1 heart'],['Lantern of Names','Each flame has forgotten someone.','rare','Enemies glow; +damage'],['Thorn Psalm','A hymn written in bramble.','common','Contact hurts enemies'],['Glass Undertow','The sea inside it pulls sideways.','uncommon','Shots seek targets'],['Black Tallow','A candle that burns downwards.','common','+20% fire rate'],['Hush Thread','Stitches silence into the air.','rare','Dodge leaves a damaging echo'],['Rook’s Tooth','A chess piece from a bloody board.','uncommon','+1 projectile'],['Ashen Veil','The face beneath is yours.','rare','Brief invulnerability after hit'],['Sable Coin','Heads: a promise. Tails: a debt.','common','+coins on room clear'],['Grief Engine','A little clock with no hands.','rare','Charged shots explode'],['Wickbone','A wick that drinks the dark.','common','Heal on boss kill'],['Pale Orchard','Fruit that ripens in winter.','uncommon','Poison shots'],['Tideworn Mantle','It drips upward in the rain.','common','Dash recharges faster'],['Choir of Flint','A choir trapped in a matchbox.','rare','Shots split on impact'],['Vesper Nail','The last nail from the first ship.','uncommon','+damage, slower fire'],['Mirror Husk','The reflection moved first.','rare','Chance to reflect shots'],['Hollow Thimble','A tailor’s measure for the soul.','common','+range'],['Ossuary Map','Someone marked the rooms in bone.','uncommon','Reveal map and secrets'],['Red Weather','A storm folded into cloth.','rare','Periodic lightning'],['Tallow Heart','Still warm after all these years.','common','+max health'],['The Unspooled','A knot with no beginning.','legendary','All shots chain'],['Mourner’s Spore','It blooms where a name was buried.','uncommon','Poison cloud on kill'],['Iron Lullaby','A music box full of nails.','rare','Enemies sometimes freeze'],['Last Horizon','A sunrise seen from underwater.','legendary','Massive damage; glow']
+['Око солёного стекла','Осколок помнит каждую нанесённую рану.','common','+5 к урону'],
+['Компас вдовы','Стрелка указывает на то, что ты потерял.','common','+12% к скорости'],
+['Пепельные чётки','Тёплые бусины. Холодная мольба.','uncommon','Снаряды поджигают'],
+['Корона мотылька','Бледная королева, чьи крылья пахнут пеплом.','uncommon','Защитная орбита'],
+['Колокол утопленника','Его звон приходит раньше звука.','rare','Снаряды пробивают врагов'],
+['Ключ из костяного мозга','Ключ от двери, которой никогда не было.','common','+1 броня'],
+['Бархатное лёгкое','Вдох, одолженный у глубины.','uncommon','+1 сердце'],
+['Фонарь забытых имён','Каждый огонёк забыл кого-то.','rare','+12% к урону'],
+['Терновый псалом','Молитва, записанная на шипах.','common','Касание ранит врагов'],
+['Стеклянное течение','Море внутри тянет в сторону добычи.','uncommon','Самонаводящиеся снаряды'],
+['Чёрный воск','Свеча, горящая вниз.','common','+20% к скорострельности'],
+['Нить тишины','Шов, прячущий тебя от опасности.','rare','Рывок оставляет ранящее эхо'],
+['Зуб ладьи','Фигура с окровавленной доски.','uncommon','+1 снаряд'],
+['Пепельная вуаль','За маской отражается твоё лицо.','rare','Короткая неуязвимость после ранения'],
+['Чёрная монета','Орёл обещает. Решка предъявляет счёт.','common','+2 монеты за боевую комнату'],
+['Механизм скорби','Маленькие часы без стрелок.','rare','Попадание взрывает цель'],
+['Кость-свеча','Фитиль, который пьёт темноту.','common','Лечение после победы над боссом'],
+['Бледный сад','Плод, созревший в разгар зимы.','uncommon','Ядовитые снаряды'],
+['Плащ встречного прилива','Дождь на нём течёт вверх.','common','Рывок восстанавливается быстрее'],
+['Кремнёвый хор','Голоса, запертые в коробке спичек.','rare','Снаряды цепляются за следующего врага'],
+['Вечерний гвоздь','Последний гвоздь с первого корабля.','uncommon','+30% к урону, −18% скорострельности'],
+['Зеркальная оболочка','Отражение двинулось первым.','rare','Шанс отразить снаряд'],
+['Пустой напёрсток','Мерка для души, которой не стало.','common','+100 к дальности'],
+['Карта костницы','Комнаты отмечены чьей-то костью.','uncommon','Открывает карту этажа'],
+['Красная непогода','Буря, свёрнутая в лоскут ткани.','rare','Периодический удар молнии'],
+['Сальное сердце','Всё ещё тёплое после долгой зимы.','common','+1 максимум здоровья'],
+['Узел без конца','Узел, которому не нужен конец.','legendary','Снаряды бьют цепью и сильнее'],
+['Спора плакальщицы','Цветёт там, где похоронили имя.','uncommon','Ядовитое облако при убийстве'],
+['Железная колыбельная','Музыкальная шкатулка, полная гвоздей.','rare','Иногда замораживает врагов'],
+['Последний горизонт','Рассвет, увиденный со дна моря.','legendary','+50% к урону и защитный ореол']
 ].map((x,i)=>({id:i,name:x[0],desc:x[1],rarity:x[2],effect:x[3]}));
-export const BIOMES=[{name:'THE SALT CHOIR',sub:'Sunken nave · where the bells still drown',floor:'#222b2b',wall:'#53605a',accent:'#a6b59a',fog:'#5e8a7b',boss:'THE CANTOR BELOW'},{name:'THE VELVET WOUND',sub:'An orchard grown through the ribs of a palace',floor:'#302527',wall:'#665047',accent:'#d08b6e',fog:'#a04d51',boss:'THE RED GARDENER'},{name:'THE PALE ENGINE',sub:'A clockwork winter with a pulse beneath it',floor:'#222730',wall:'#536071',accent:'#9caed0',fog:'#596f9a',boss:'THE HOURLESS KING'}];
+
+export const BIOMES=[
+ {name:'СОЛЁНЫЙ ХОР',sub:'Затонувший неф, где колокола всё ещё тонут',floor:'#202c2b',wall:'#53655c',accent:'#c4d2a8',fog:'#5e8a7b',boss:'ПОДВОДНЫЙ ПЕВЧИЙ'},
+ {name:'БАРХАТНАЯ РАНА',sub:'Сад, проросший сквозь дворцовые рёбра',floor:'#302427',wall:'#71524c',accent:'#e5a078',fog:'#a04d51',boss:'КРАСНЫЙ САДОВНИК'},
+ {name:'БЛЕДНЫЙ МЕХАНИЗМ',sub:'Часовая зима с бьющимся сердцем',floor:'#222832',wall:'#526176',accent:'#b7c8e8',fog:'#596f9a',boss:'КОРОЛЬ БЕЗ ЧАСОВ'}
+];
