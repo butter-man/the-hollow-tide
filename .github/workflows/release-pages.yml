@@ -86,7 +86,7 @@ jobs:
         with:
           tag_name: v${{ steps.metadata.outputs.version }}
           name: The Hollow Tide v${{ steps.metadata.outputs.version }}
-          body_path: CHANGELOG.md
+          body_path: RELEASE_NOTES.md
           generate_release_notes: true
 
       - name: Deploy GitHub Pages
