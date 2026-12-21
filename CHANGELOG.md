@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 — 2026-12-21
+
+- fix: restore styled 3d hud overlay
+
 ## 1.3.0 — 2026-12-21
 
 - feat: replace drift canvas with three.js chase camera
