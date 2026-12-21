@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-21
+
+- fix: bust static asset caches on every release
+
 ## 1.1.1 — 2026-12-21
 
 - fix: keep relic summary visible on small screens
