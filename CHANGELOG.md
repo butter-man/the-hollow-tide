@@ -2,6 +2,10 @@
 
 ## 1.0.0 — 2026-12-21
 
+- Automated release from the main branch. See the commit history for changes in this build.
+
+## 1.0.0 — 2026-12-21
+
 - First playable release of **The Hollow Tide**.
 - Added three procedural biome descents, six enemy behaviours and a multi-phase keeper encounter per depth.
 - Added 30 original relics with combat effects and item interactions.
