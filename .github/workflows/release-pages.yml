@@ -39,6 +39,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Install dependencies
+        run: npm ci
+
       - name: Validate source
         run: npm run check
 
@@ -72,7 +75,7 @@ jobs:
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add version.json package.json CHANGELOG.md
+          git add version.json package.json package-lock.json CHANGELOG.md
           if ! git diff --cached --quiet; then
             git commit -m "chore(release): v$VERSION"
           fi

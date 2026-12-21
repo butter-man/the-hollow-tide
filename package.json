@@ -5,7 +5,12 @@
   "type": "module",
   "scripts": {
     "start": "python -m http.server 8000",
-    "check": "node --check src/main.js && node --check src/data.js && node --check drift/main.js && node --check drift/vehicle.js && node --check drift/tracks.js && node --check drift/audio.js && node --check scripts/build.js && node --check scripts/release.js",
-    "build": "node scripts/build.js"
+    "prestart": "node scripts/vendor-three.js",
+    "check": "node --check src/main.js && node --check src/data.js && node --check drift/main.js && node --check drift/vehicle.js && node --check drift/tracks.js && node --check drift/audio.js && node --check drift/track3d.js && node --check drift/car3d.js && node --check drift/renderer3d.js && node --check scripts/vendor-three.js && node --check scripts/build.js && node --check scripts/release.js",
+    "build": "node scripts/build.js",
+    "prebuild": "node scripts/vendor-three.js"
+  },
+  "dependencies": {
+    "three": "0.188.0"
   }
 }

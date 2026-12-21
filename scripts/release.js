@@ -10,6 +10,7 @@ if(hasPreviousRelease){let [major,minor,patch]=info.version.split('.').map(Numbe
 info.releaseDate=new Date().toISOString().slice(0,10);
 fs.writeFileSync('version.json',`${JSON.stringify(info,null,2)}\n`);
 const pkg=JSON.parse(fs.readFileSync('package.json','utf8'));pkg.version=info.version;fs.writeFileSync('package.json',`${JSON.stringify(pkg,null,2)}\n`);
+const lockPath='package-lock.json';if(fs.existsSync(lockPath)){const lock=JSON.parse(fs.readFileSync(lockPath,'utf8'));lock.version=info.version;if(lock.packages?.[''])lock.packages[''].version=info.version;fs.writeFileSync(lockPath,`${JSON.stringify(lock,null,2)}\n`)}
 
 const log=fs.readFileSync('CHANGELOG.md','utf8');
 let section;
