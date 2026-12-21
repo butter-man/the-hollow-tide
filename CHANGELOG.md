@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2 — 2026-12-21
+
+- fix: bust drift module caches per release
+
 ## 1.3.1 — 2026-12-21
 
 - fix: restore styled 3d hud overlay
