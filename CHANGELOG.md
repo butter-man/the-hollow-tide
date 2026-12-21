@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 — 2026-12-21
+
+- feat: add first drift simulator build
+
 ## 1.1.2 — 2026-12-21
 
 - fix: bust static asset caches on every release
